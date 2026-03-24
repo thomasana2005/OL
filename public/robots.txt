@@ -1,0 +1,7 @@
+User-agent: Googlebot
+Disallow: /nogooglebot/
+
+User-agent: *
+Allow: /
+
+Sitemap: https://junior-slippery-tapir-4gxbbf.teleporthq.app/sitemap.xml
